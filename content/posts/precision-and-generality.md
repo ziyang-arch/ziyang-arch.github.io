@@ -2,7 +2,7 @@
 title: "Precision and Generality"
 date: 2026-09-16
 draft: false
-categories: ["Musing"]
+categories: ["Career"]
 tags: ["Reflection", "Career", "AI Workflow"]
 ---
 
