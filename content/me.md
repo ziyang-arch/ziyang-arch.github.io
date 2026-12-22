@@ -2,9 +2,9 @@
 title: "About me"
 date: 2026-02-13
 ---
-<img src="/pictures/profile_2026v3.jpg" alt="Profile photo" class="about_me-photo" />
+<img src="/pictures/profile_2026v4.jpg" alt="Profile photo" class="about_me-photo" />
 
-My name is Ziyang Jia, a PhD student in Computer Science at UC Riverside, working on GPU systems for ML applications.
+My name is Ziyang Jia. I received my PhD in Computer Science from UC Riverside, working on GPU systems for ML applications.
 I'm interested in creating better ML systems, making them faster, more energy-efficient on new generation of hardware and new generation of applications.
 
 In life, I'm a music lover and like to play Chopin and jazz on piano. As a tennis player, I like to play sets with 3.5-4.5 players. I often feel benefited from the music and sports even in other field of study or work.
@@ -48,6 +48,7 @@ In life, I'm a music lover and like to play Chopin and jazz on piano. As a tenni
 
 ## News
 
+- 🎓 **Dec 1, 2026:** I [defended my PhD dissertation and graduated](https://lnkd.in/p/guuu8k57) from UC Riverside!
 - 🎉 **Aug 2026:** Tri-serve accepted at **ICCD 2026** as a regular paper!
 - 🎉 **Aug 2026:** NIXT accepted at **IISWC 2026**!
 - 🎉 I will be joining Meta's AI System SW/HW co-design team as a research scientist intern in June!
@@ -83,7 +84,7 @@ My research centers on energy-efficient system software for large-scale ML — f
 ## Education
 
 ### University of California, Riverside
-**Ph.D. in Computer Science** | *Sept 2021 - 2026 (Expected)*
+**Ph.D. in Computer Science** | *Sept 2021 - 2026*
 - Luckily Advised by [Dr. Daniel Wong](https://danielwong.org) and [Prof. Laxmi Bhuyan](https://www.cs.ucr.edu/~bhuyan/), we have been working on exploring improving the energy efficiency of LLM training and inference wokrload on multi-GPU systems. 
 
 
