@@ -20,6 +20,10 @@ theme = 'PaperMod'
         name = "Publications"
         url = "/publications/"
         weight = 20
+    [[menu.main]]
+        name = "PokerLab"
+        url = "https://ziyang-arch.github.io/poker/" # web trainer from the ziyang-arch/poker repo (its own Pages site)
+        weight = 30
 
 [params]
     env = 'production'
